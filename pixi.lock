@@ -8051,8 +8051,8 @@ packages:
   requires_python: '>=3.10'
 - pypi: ./
   name: data-center-siting-lab
-  version: 10000.dev17+g4a771dbea.d20261221
-  sha256: 3d9b58c2dc623553a9d9c38b3ebd5991c5660639b6206668d7079dc30cd03357
+  version: 10000.dev20+g7246ee421
+  sha256: 97295bf05c106e92d7b71ac155721ad4cb399d78e6866b1f78cec074311eebbc
   requires_dist:
   - exactextract>=0.3.0,<0.4
   - geopandas>=1.1.1,<2
