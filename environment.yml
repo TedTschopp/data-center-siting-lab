@@ -7,9 +7,9 @@ dependencies:
   - pandas>=2.3.3,<3
   - geopandas>=1.1.1,<2
   - rasterio>=1.4.4,<2
-  - gdal>=3.12.1,<4
+  - gdal>=3.13.1,<4
   - pyogrio>=0.12.1,<0.13
-  - pyarrow>=22.0.0,<23
+  - pyarrow>=23.0.1,<24
   - proj-data>=1.24,<2
   - tqdm>=4.67.1,<5
   - exactextract>=0.2.2,<1
